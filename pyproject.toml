@@ -1,0 +1,17 @@
+[project]
+name = "contrastive-terms"
+version = "1.0.0"
+requires-python = "==3.12.*"
+dependencies = [
+    "en-core-web-lg",
+    "numpy==2.4.3",
+    "pandas==3.0.2",
+    "pyarrow==23.0.1",
+    "spacy==3.8.11",
+]
+
+[project.optional-dependencies]
+gpu = ["cupy-cuda12x==13.6.0"]
+
+[tool.uv.sources]
+en-core-web-lg = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl" }
