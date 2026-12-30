@@ -1,0 +1,7 @@
+corpus,tokens,candidates,all,specific,common,ood
+corruption,44090,14850,927,278,643,6
+equitation,49858,17861,1155,777,309,69
+heart-failure,44369,29327,2361,1884,319,158
+wind-energy,45181,25410,1091,781,296,14
+wikitext2,1675789,663192,,,,
+wikitext103,82772027,19263398,,,,

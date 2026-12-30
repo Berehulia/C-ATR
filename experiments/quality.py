@@ -118,8 +118,8 @@ def prepare_missing(domains, workers):
 
 def run_quality(skip_wikitext_103, workers):
     domains = fetch_corpora(skip_wikitext_103=skip_wikitext_103)
-    size = "small" if skip_wikitext_103 else "full"
-    output = RESULTS / "quality" / size
+    run_folder = "small" if skip_wikitext_103 else "latest"
+    output = RESULTS / "quality" / run_folder
     output.mkdir(parents=True, exist_ok=True)
 
     prepare_missing(domains, workers)

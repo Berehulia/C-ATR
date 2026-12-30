@@ -137,9 +137,7 @@ def benchmark_pairs(domains, preparation):
 
 def run_benchmark(skip_wikitext_103, gpu):
     domains = fetch_corpora(skip_wikitext_103=skip_wikitext_103)
-    size = "small" if skip_wikitext_103 else "full"
-    device = "gpu" if gpu else "cpu"
-    output = RESULTS / "efficiency" / size / device
+    output = RESULTS / "efficiency" / "latest"
     output.mkdir(parents=True, exist_ok=True)
 
     preparation = benchmark_preparations(domains, gpu)

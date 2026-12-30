@@ -1,0 +1,5 @@
+corpus,corruption,equitation,heart-failure,wind-energy
+corruption,927,4,2,0
+equitation,4,1155,8,5
+heart-failure,2,8,2361,2
+wind-energy,0,5,2,1091

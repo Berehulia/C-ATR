@@ -5,6 +5,8 @@ Mykyta Berehulia, Victoria Kosa and Vadim Ermolayev
 Reproduce the article's term recognition and efficiency experiments on four
 English ACTER domains and WikiText.
 
+The [results folder](results/) contains the latest quality and benchmark CSVs.
+
 Run from the repository root with [uv](https://docs.astral.sh/uv/). The first run
 downloads the dependencies, spaCy model and corpora. Use `--skip-wikitext-103`
 for a smaller run.
